@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<body>
+		<form action="/generateImage" method="post">
+					<input type="text" name="prompt">
+					<input type="submit" value="Ask GPT">
+		</form>
+		<div>
+			<p th:if="${url}">
+				<img th:src="${url}" alt="Image"/>
+			</p>
+		</div>
+	</body>
+</html>

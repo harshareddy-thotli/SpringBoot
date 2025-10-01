@@ -1,0 +1,13 @@
+package com.jfs;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class RevSpringBootApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(RevSpringBootApplication.class, args);
+	}
+
+}

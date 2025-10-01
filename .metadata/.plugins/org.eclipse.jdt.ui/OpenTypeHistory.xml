@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<typeInfoHistroy>
+    <typeInfo handle="=FirstSpringBootProject/\/Users\/harshavardhanreddythotli\/.m2\/repository\/com\/fasterxml\/jackson\/core\/jackson-databind\/2.19.2\/jackson-databind-2.19.2.jar=/maven.pomderived=/true=/=/maven.groupId=/com.fasterxml.jackson.core=/=/maven.artifactId=/jackson-databind=/=/maven.version=/2.19.2=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;com.fasterxml.jackson.databind(ObjectMapper.class[ObjectMapper" modifiers="33" timestamp="1752861007000"/>
+    <typeInfo handle="=OrderManagement/\/Users\/harshavardhanreddythotli\/.m2\/repository\/org\/springframework\/data\/spring-data-jpa\/3.5.3\/spring-data-jpa-3.5.3.jar=/maven.pomderived=/true=/=/maven.groupId=/org.springframework.data=/=/maven.artifactId=/spring-data-jpa=/=/maven.version=/3.5.3=/=/maven.scope=/compile=/=/maven.pomderived=/true=/&lt;org.springframework.data.jpa.repository(JpaRepository.class[JpaRepository" modifiers="1537" timestamp="1755246439000"/>
+</typeInfoHistroy>

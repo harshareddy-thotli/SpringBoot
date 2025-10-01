@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Extract method &apos;private List&lt;ProductResponseDto&gt; extracted(List&lt;Product&gt; products)&apos; from &apos;com.jfs.service.impl.ProductServiceImpl.getProducts()&apos; to &apos;com.jfs.service.impl.ProductServiceImpl&apos;&#x0A;- Original project: &apos;OrderManagement&apos;&#x0A;- Method name: &apos;extracted&apos;&#x0A;- Destination type: &apos;com.jfs.service.impl.ProductServiceImpl&apos;&#x0A;- Declared visibility: &apos;private&apos;" comments="false" description="Extract method &apos;extracted&apos;" destination="0" exceptions="false" flags="786434" id="org.eclipse.jdt.ui.extract.method" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.jfs.service.impl{ProductServiceImpl.java" name="extracted" replace="false" selection="1501 286" stamp="1756480160075" version="1.0" visibility="2"/>
+</session>

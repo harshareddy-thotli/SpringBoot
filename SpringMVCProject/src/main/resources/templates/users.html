@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title>Home</title>
+	</head>
+	<body>
+		<tr>
+			<th> Name</th>
+			<th> Password</th>
+		</tr>
+		<tbody>
+			<tr tr:each="user : ${userList}"></tr>
+			<tr th:text="${user.name}"></tr>
+			<tr th:text="${user.password}"></tr>
+		</tbody>
+	</body>
+</html>

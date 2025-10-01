@@ -1,0 +1,5 @@
+package com.jfs.service.impl;
+
+public class EmployeeServiceImpl {
+
+}

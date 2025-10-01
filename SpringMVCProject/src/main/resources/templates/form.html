@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title>form</title>
+	</head>
+	<body>
+		<form th:action="@{/formdata}" th:object="${user}" method="post">
+			Name : <input type = "text" th:field="*{name}"> <br><br>
+			Password : <input type = "text" th:field="*{password}"> <br> <br>
+			<input type = "submit" value="submit">
+		</form>
+	</body>
+	
+</html>

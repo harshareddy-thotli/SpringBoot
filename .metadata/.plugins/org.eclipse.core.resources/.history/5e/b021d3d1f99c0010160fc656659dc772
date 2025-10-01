@@ -1,0 +1,11 @@
+package com.jfs.service;
+
+import org.springframework.stereotype.Component;
+
+import com.jfs.dto.EmployeeRequestDto;
+import com.jfs.model.Employee;
+
+public interface EmployeeService {
+
+	public Employee addEmployee(EmployeeRequestDto employeeRequest);
+}

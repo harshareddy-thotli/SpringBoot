@@ -1,0 +1,3 @@
+spring.application.name=SpringAI
+
+spring.ai.openai.api-key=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

@@ -1,0 +1,30 @@
+package com.jfs.service.impl;
+
+import org.springframework.beans.BeanUtils;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
+import com.jfs.controller.EmployeeController;
+import com.jfs.dao.EmployeeRepository;
+import com.jfs.dto.EmployeeRequestDto;
+import com.jfs.dto.EmployeeResponseDto;
+import com.jfs.model.Employee;
+import com.jfs.service.EmployeeService;
+
+@Component
+public class EmployeeServiceImpl implements EmployeeService {
+	
+	@Autowired
+	EmployeeRepository employeeRepository;
+
+	@Override
+	public EmployeeResponseDto addEmployee(EmployeeRequestDto employeeRequest) {
+		Employee emp = new Employee();
+		BeanUtils.copyProperties(employeeRequest, emp);
+		Employee savedEmployee = employeeRepository.save(emp);
+		EmployeeResponseDto empResponse = new  EmployeeResponseDto();
+		BeanUtils.copyProperties(savedEmployee, empResponse);
+		System.out.println(empResponse.getId());
+		return empResponse;
+	}
+
+}

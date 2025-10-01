@@ -1,0 +1,17 @@
+package com.jfs.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.GetMapping;
+
+import com.jfs.dto.EmployeeRequestDto;
+
+@Controller
+public class EmployeeThymeLeafController {
+	
+	@GetMapping("/hi")
+	public String addEmp(Model model) {
+		model.addAttribute("employee",new EmployeeRequestDto());
+		return "addEmployee";
+	}
+}

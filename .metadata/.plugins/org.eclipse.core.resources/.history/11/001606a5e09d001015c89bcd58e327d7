@@ -1,0 +1,19 @@
+package com.jfs.aspect;
+
+import org.aspectj.lang.ProceedingJoinPoint;
+import org.aspectj.lang.annotation.Aspect;
+import org.aspectj.lang.annotation.Before;
+import org.springframework.stereotype.Component;
+
+import lombok.extern.slf4j.Slf4j;
+
+@Aspect
+@Component
+@Slf4j
+public class LoggingAspect {
+	
+	@Before("execution(* com.jfs.service.impl.EmployeeServiceImpl.addEmployee(..))")
+	public void afterSaveUserLog(ProceedingJoinPoint pj) {
+		log.info("Entering the method {}",pj.getSignature().getName());
+	}
+}

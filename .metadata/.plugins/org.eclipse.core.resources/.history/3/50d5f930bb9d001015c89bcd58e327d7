@@ -1,0 +1,14 @@
+package com.jfs.exceptions;
+
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+
+@RestControllerAdvice
+public class GlobalExceptionHandler {
+	
+	@ExceptionHandler(EmployeeNotFoundException.class)
+	public String EmployeeNotFoundException(EmployeeNotFoundException e) {
+		throw new EmployeeNotFoundException("Employee Not Found with the given email");
+	}
+	
+}

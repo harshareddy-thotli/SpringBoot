@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<body>
+		<h1>FLM GPT</h1>
+		<form action="flmgpt" method="post">
+			<input type="text" name="prompt">
+			<input type="submit" value="Ask GPT">
+		</form>
+	</body>
+</html>

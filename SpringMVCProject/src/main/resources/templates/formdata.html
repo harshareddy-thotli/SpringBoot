@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title>formdata</title>
+	</head>
+	<body>
+		<h1>Hi, <span th:text="${name}"></span></h1>
+		<h3>Your password is, <span th:text="${password}"></span></h3>
+	
+		<a th:href="@{/list}">Display Iterative List</a>
+	</body>
+	
+</html>

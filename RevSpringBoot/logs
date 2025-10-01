@@ -1,0 +1,1024 @@
+2025/09/30 14:31:03 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 18 class path changes (0 additions, 0 deletions, 18 modifications)
+2025/09/30 14:31:03 INFO  [Thread-5] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:31:03 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:31:03 INFO  [Thread-5] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:31:03 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:31:03 INFO  [Thread-5] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:31:03 INFO  [Thread-5] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:31:03 INFO  [Thread-5] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown initiated...
+2025/09/30 14:31:03 INFO  [Thread-5] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown completed.
+2025/09/30 14:31:03 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 4798 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:31:03 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:31:03 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:31:03 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:31:03 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 14:31:03 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:31:03 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:31:03 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:31:03 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:31:03 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 209 ms
+2025/09/30 14:31:03 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:31:03 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:31:03 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:31:03 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-2 - Starting...
+2025/09/30 14:31:03 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@622a16d3
+2025/09/30 14:31:03 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-2 - Start completed.
+2025/09/30 14:31:03 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:31:03 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:31:03 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:31:03 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:31:04 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:31:04 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:31:04 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 26 ms
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:31:04 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.725 seconds (process running for 366.851)
+2025/09/30 14:31:04 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:32:35 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+2025/09/30 14:32:35 INFO  [Thread-7] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:32:35 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:32:35 INFO  [Thread-7] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:32:35 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:32:35 INFO  [Thread-7] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:32:35 INFO  [Thread-7] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:32:35 INFO  [Thread-7] c.z.h.HikariDataSource  -HikariPool-2 - Shutdown initiated...
+2025/09/30 14:32:35 INFO  [Thread-7] c.z.h.HikariDataSource  -HikariPool-2 - Shutdown completed.
+2025/09/30 14:32:35 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 4798 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:32:35 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:32:35 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:32:35 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:32:35 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 14:32:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:32:35 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:32:35 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:32:35 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:32:35 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 180 ms
+2025/09/30 14:32:35 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:32:35 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:32:35 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:32:35 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-3 - Starting...
+2025/09/30 14:32:35 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3fc80a0b
+2025/09/30 14:32:35 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-3 - Start completed.
+2025/09/30 14:32:35 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:32:35 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:32:35 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:32:35 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:32:36 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:32:36 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:32:36 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 22 ms
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:32:36 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.546 seconds (process running for 458.805)
+2025/09/30 14:32:36 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:33:32 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+2025/09/30 14:33:32 INFO  [Thread-11] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:33:32 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:33:32 INFO  [Thread-11] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:33:32 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:33:32 INFO  [Thread-11] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:33:32 INFO  [Thread-11] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:33:32 INFO  [Thread-11] c.z.h.HikariDataSource  -HikariPool-3 - Shutdown initiated...
+2025/09/30 14:33:32 INFO  [Thread-11] c.z.h.HikariDataSource  -HikariPool-3 - Shutdown completed.
+2025/09/30 14:33:32 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 4798 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:33:32 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:33:32 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:33:32 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:33:32 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:33:32 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 158 ms
+2025/09/30 14:33:32 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:33:32 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:33:32 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-4 - Starting...
+2025/09/30 14:33:32 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@435486b1
+2025/09/30 14:33:32 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-4 - Start completed.
+2025/09/30 14:33:32 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:33:32 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:33:32 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:33:32 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:33:32 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:33:32 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 19 ms
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:33:32 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.511 seconds (process running for 515.389)
+2025/09/30 14:33:32 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:34:22 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (1 addition, 0 deletions, 0 modifications)
+2025/09/30 14:34:22 INFO  [Thread-15] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:34:22 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:34:22 INFO  [Thread-15] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:34:22 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:34:22 INFO  [Thread-15] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:34:22 INFO  [Thread-15] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:34:22 INFO  [Thread-15] c.z.h.HikariDataSource  -HikariPool-4 - Shutdown initiated...
+2025/09/30 14:34:22 INFO  [Thread-15] c.z.h.HikariDataSource  -HikariPool-4 - Shutdown completed.
+2025/09/30 14:34:22 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 4798 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:34:22 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:34:22 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:34:22 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:34:22 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 14:34:22 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:34:22 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:34:22 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:34:22 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:34:22 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 148 ms
+2025/09/30 14:34:22 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:34:22 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:34:22 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:34:22 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-5 - Starting...
+2025/09/30 14:34:22 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@64a6fa2b
+2025/09/30 14:34:22 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-5 - Start completed.
+2025/09/30 14:34:22 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:34:22 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:34:22 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:34:22 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:34:23 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:34:23 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:34:23 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 21 ms
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:34:23 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.511 seconds (process running for 565.87)
+2025/09/30 14:34:23 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:34:26 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:34:26 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:34:26 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:34:26 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:34:26 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:34:26 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource  -HikariPool-5 - Shutdown initiated...
+2025/09/30 14:34:26 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource  -HikariPool-5 - Shutdown completed.
+2025/09/30 14:47:59 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:47:59 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:47:59 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:47:59 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor  -Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025/09/30 14:47:59 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor  -For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025/09/30 14:48:00 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:48:00 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 26 ms. Found 1 JPA repository interface.
+2025/09/30 14:48:00 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:48:00 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:48:00 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:48:00 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:48:00 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 903 ms
+2025/09/30 14:48:00 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:48:00 INFO  [restartedMain] o.hibernate.Version  -HHH000412: Hibernate ORM core version 6.6.29.Final
+2025/09/30 14:48:00 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:48:00 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:48:00 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Starting...
+2025/09/30 14:48:01 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2426b0ab
+2025/09/30 14:48:01 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Start completed.
+2025/09/30 14:48:01 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:48:01 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:48:01 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:48:01 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:48:02 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:48:02 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:48:02 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:48:02 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:48:02 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:48:02 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:48:02 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 44 ms
+2025/09/30 14:48:02 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:48:02 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:48:02 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 3.078 seconds (process running for 3.391)
+2025/09/30 14:48:11 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 14:48:11 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 14:48:11 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Completed initialization in 19 ms
+2025/09/30 14:48:11 DEBUG [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 14:48:11 INFO  [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 14:48:16 DEBUG [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 14:50:47 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 14:50:47 INFO  [Thread-5] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:50:47 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:50:47 INFO  [Thread-5] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:50:47 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:50:47 INFO  [Thread-5] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:50:47 INFO  [Thread-5] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:50:47 INFO  [Thread-5] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown initiated...
+2025/09/30 14:50:47 INFO  [Thread-5] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown completed.
+2025/09/30 14:50:47 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:50:47 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:50:47 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:50:47 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:50:47 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 6 ms. Found 1 JPA repository interface.
+2025/09/30 14:50:47 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:50:47 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:50:47 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:50:47 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:50:47 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 204 ms
+2025/09/30 14:50:47 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:50:47 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:50:47 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:50:47 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-2 - Starting...
+2025/09/30 14:50:47 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@62f60a05
+2025/09/30 14:50:47 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-2 - Start completed.
+2025/09/30 14:50:47 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:50:47 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:50:47 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:50:47 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:50:48 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:50:48 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:50:48 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 23 ms
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:50:48 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.608 seconds (process running for 169.154)
+2025/09/30 14:50:48 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:51:32 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 14:51:32 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 14:51:32 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Completed initialization in 3 ms
+2025/09/30 14:53:23 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 19 class path changes (0 additions, 0 deletions, 19 modifications)
+2025/09/30 14:53:23 INFO  [Thread-7] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:53:23 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:53:23 INFO  [Thread-7] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:53:23 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:53:23 INFO  [Thread-7] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:53:23 INFO  [Thread-7] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:53:23 INFO  [Thread-7] c.z.h.HikariDataSource  -HikariPool-2 - Shutdown initiated...
+2025/09/30 14:53:23 INFO  [Thread-7] c.z.h.HikariDataSource  -HikariPool-2 - Shutdown completed.
+2025/09/30 14:53:23 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:53:23 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:53:23 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:53:24 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:53:24 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:53:24 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 197 ms
+2025/09/30 14:53:24 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:53:24 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:53:24 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-3 - Starting...
+2025/09/30 14:53:24 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@74e26724
+2025/09/30 14:53:24 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-3 - Start completed.
+2025/09/30 14:53:24 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:53:24 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:53:24 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:53:24 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:53:24 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:53:24 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 24 ms
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:53:24 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.578 seconds (process running for 325.557)
+2025/09/30 14:53:24 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:53:32 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 14:53:32 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 14:53:32 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Completed initialization in 4 ms
+2025/09/30 14:53:32 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 14:53:32 INFO  [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 14:53:36 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 14:55:02 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+2025/09/30 14:55:02 INFO  [Thread-11] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:55:02 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:55:02 INFO  [Thread-11] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:55:02 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:55:02 INFO  [Thread-11] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:55:02 INFO  [Thread-11] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:55:02 INFO  [Thread-11] c.z.h.HikariDataSource  -HikariPool-3 - Shutdown initiated...
+2025/09/30 14:55:02 INFO  [Thread-11] c.z.h.HikariDataSource  -HikariPool-3 - Shutdown completed.
+2025/09/30 14:55:02 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:55:02 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:55:02 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interface.
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:55:03 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:55:03 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:55:03 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 384 ms
+2025/09/30 14:55:03 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:55:03 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:55:03 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-4 - Starting...
+2025/09/30 14:55:03 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@531780f4
+2025/09/30 14:55:03 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-4 - Start completed.
+2025/09/30 14:55:03 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:55:03 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:55:03 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:55:03 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:55:03 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:55:03 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 21 ms
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:55:03 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.876 seconds (process running for 424.904)
+2025/09/30 14:55:03 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:55:05 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 19 class path changes (0 additions, 0 deletions, 19 modifications)
+2025/09/30 14:55:05 INFO  [Thread-15] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:55:05 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:55:05 INFO  [Thread-15] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:55:05 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:55:05 INFO  [Thread-15] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:55:05 INFO  [Thread-15] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:55:05 INFO  [Thread-15] c.z.h.HikariDataSource  -HikariPool-4 - Shutdown initiated...
+2025/09/30 14:55:05 INFO  [Thread-15] c.z.h.HikariDataSource  -HikariPool-4 - Shutdown completed.
+2025/09/30 14:55:05 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:55:05 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:55:05 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 2 ms. Found 1 JPA repository interface.
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:55:05 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:55:05 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:55:05 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 121 ms
+2025/09/30 14:55:05 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:55:05 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:55:05 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-5 - Starting...
+2025/09/30 14:55:05 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@612fd888
+2025/09/30 14:55:05 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-5 - Start completed.
+2025/09/30 14:55:05 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:55:05 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:55:05 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:55:05 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:55:05 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:55:05 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 19 ms
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:55:05 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.431 seconds (process running for 426.772)
+2025/09/30 14:55:05 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:55:13 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 19 class path changes (0 additions, 0 deletions, 19 modifications)
+2025/09/30 14:55:13 INFO  [Thread-19] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:55:13 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:55:13 INFO  [Thread-19] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:55:13 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:55:13 INFO  [Thread-19] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:55:13 INFO  [Thread-19] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:55:13 INFO  [Thread-19] c.z.h.HikariDataSource  -HikariPool-5 - Shutdown initiated...
+2025/09/30 14:55:13 INFO  [Thread-19] c.z.h.HikariDataSource  -HikariPool-5 - Shutdown completed.
+2025/09/30 14:55:13 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:55:13 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:55:13 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:55:13 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:55:13 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 2 ms. Found 1 JPA repository interface.
+2025/09/30 14:55:13 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:55:13 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:55:13 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:55:14 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 271 ms
+2025/09/30 14:55:14 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:55:14 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:55:14 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-6 - Starting...
+2025/09/30 14:55:14 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@35c079a7
+2025/09/30 14:55:14 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-6 - Start completed.
+2025/09/30 14:55:14 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:55:14 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:55:14 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:55:14 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:55:14 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:55:14 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 21 ms
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:55:14 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.762 seconds (process running for 435.528)
+2025/09/30 14:55:14 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:55:42 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 14:55:42 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 14:55:42 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Completed initialization in 7 ms
+2025/09/30 14:55:42 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 14:55:42 INFO  [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 14:55:46 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 14:57:50 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 14:57:50 INFO  [Thread-23] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:57:50 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:57:50 INFO  [Thread-23] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:57:50 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:57:50 INFO  [Thread-23] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 14:57:50 INFO  [Thread-23] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:57:50 INFO  [Thread-23] c.z.h.HikariDataSource  -HikariPool-6 - Shutdown initiated...
+2025/09/30 14:57:50 INFO  [Thread-23] c.z.h.HikariDataSource  -HikariPool-6 - Shutdown completed.
+2025/09/30 14:57:50 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5447 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:57:50 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:57:50 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:57:50 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:57:50 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:57:50 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 137 ms
+2025/09/30 14:57:50 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:57:50 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:57:50 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-7 - Starting...
+2025/09/30 14:57:50 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43ebd245
+2025/09/30 14:57:50 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-7 - Start completed.
+2025/09/30 14:57:50 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-7)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:57:50 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:57:50 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:57:50 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:57:50 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:57:50 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 18 ms
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:57:50 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.454 seconds (process running for 592.001)
+2025/09/30 14:57:50 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 14:57:59 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5571 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:57:59 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:57:59 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:57:59 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor  -Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025/09/30 14:57:59 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor  -For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025/09/30 14:57:59 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:57:59 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 27 ms. Found 1 JPA repository interface.
+2025/09/30 14:58:00 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:58:00 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:58:00 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:58:00 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:58:00 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 908 ms
+2025/09/30 14:58:00 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:58:00 INFO  [restartedMain] o.hibernate.Version  -HHH000412: Hibernate ORM core version 6.6.29.Final
+2025/09/30 14:58:00 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:58:00 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:58:00 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Starting...
+2025/09/30 14:58:00 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7659bd8b
+2025/09/30 14:58:00 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Start completed.
+2025/09/30 14:58:00 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:58:01 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:58:01 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:58:01 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:58:01 WARN  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -Unable to start LiveReload server
+2025/09/30 14:58:01 WARN  [restartedMain] o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext  -Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025/09/30 14:58:01 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:58:01 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown initiated...
+2025/09/30 14:58:01 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown completed.
+2025/09/30 14:58:01 INFO  [restartedMain] o.s.b.a.l.ConditionEvaluationReportLogger  -
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025/09/30 14:58:01 ERROR [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter  -
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025/09/30 14:58:05 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:58:06 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:58:06 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 14:58:06 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 14:58:06 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:58:06 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource  -HikariPool-7 - Shutdown initiated...
+2025/09/30 14:58:06 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource  -HikariPool-7 - Shutdown completed.
+2025/09/30 14:58:13 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 14:58:13 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 14:58:13 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 14:58:13 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor  -Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025/09/30 14:58:13 INFO  [restartedMain] o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor  -For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025/09/30 14:58:13 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 14:58:14 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 23 ms. Found 1 JPA repository interface.
+2025/09/30 14:58:14 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 14:58:14 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:58:14 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:58:14 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:58:14 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 831 ms
+2025/09/30 14:58:14 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 14:58:14 INFO  [restartedMain] o.hibernate.Version  -HHH000412: Hibernate ORM core version 6.6.29.Final
+2025/09/30 14:58:14 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 14:58:14 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 14:58:14 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Starting...
+2025/09/30 14:58:14 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@161c9ad6
+2025/09/30 14:58:14 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-1 - Start completed.
+2025/09/30 14:58:14 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 14:58:15 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 14:58:15 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 14:58:15 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 14:58:15 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 14:58:16 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 14:58:16 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 14:58:16 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 14:58:16 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 14:58:16 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 14:58:16 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 45 ms
+2025/09/30 14:58:16 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 14:58:16 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 14:58:16 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 2.792 seconds (process running for 2.978)
+2025/09/30 14:58:27 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 14:58:27 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 14:58:27 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Completed initialization in 2 ms
+2025/09/30 14:58:27 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 14:58:27 INFO  [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 14:58:31 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 15:01:55 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:01:55 INFO  [Thread-5] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:01:55 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:01:55 INFO  [Thread-5] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:01:55 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:01:55 INFO  [Thread-5] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:01:55 INFO  [Thread-5] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:01:55 INFO  [Thread-5] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown initiated...
+2025/09/30 15:01:55 INFO  [Thread-5] c.z.h.HikariDataSource  -HikariPool-1 - Shutdown completed.
+2025/09/30 15:01:55 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:01:55 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:01:55 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:01:55 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:01:55 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interface.
+2025/09/30 15:01:55 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:01:55 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:01:55 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:01:55 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:01:55 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 208 ms
+2025/09/30 15:01:56 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:01:56 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:01:56 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-2 - Starting...
+2025/09/30 15:01:56 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@53154013
+2025/09/30 15:01:56 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-2 - Start completed.
+2025/09/30 15:01:56 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:01:56 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:01:56 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:01:56 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:01:56 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:01:56 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 25 ms
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:01:56 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.64 seconds (process running for 223.266)
+2025/09/30 15:01:56 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:02:08 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 15:02:08 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 15:02:08 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Completed initialization in 1 ms
+2025/09/30 15:02:08 INFO  [http-nio-8080-exec-2] c.j.a.LoggingAspect  -Entering the addEmployee user method
+2025/09/30 15:02:08 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 15:02:08 INFO  [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 15:02:13 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 15:03:07 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:03:07 INFO  [Thread-7] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:03:07 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:03:07 INFO  [Thread-7] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:03:07 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:03:07 INFO  [Thread-7] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:03:07 INFO  [Thread-7] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:03:07 INFO  [Thread-7] c.z.h.HikariDataSource  -HikariPool-2 - Shutdown initiated...
+2025/09/30 15:03:07 INFO  [Thread-7] c.z.h.HikariDataSource  -HikariPool-2 - Shutdown completed.
+2025/09/30 15:03:07 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:03:07 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:03:07 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:03:07 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:03:07 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interface.
+2025/09/30 15:03:07 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:03:07 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:03:07 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:03:07 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:03:07 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 178 ms
+2025/09/30 15:03:07 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:03:07 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:03:07 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:03:07 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-3 - Starting...
+2025/09/30 15:03:07 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e85088
+2025/09/30 15:03:07 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-3 - Start completed.
+2025/09/30 15:03:07 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-3)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:03:07 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:03:07 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:03:07 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:03:08 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:03:08 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:03:08 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 22 ms
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:03:08 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.567 seconds (process running for 295.067)
+2025/09/30 15:03:08 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:03:31 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 15:03:31 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 15:03:31 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Completed initialization in 12 ms
+2025/09/30 15:03:31 DEBUG [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 15:03:31 INFO  [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 15:03:35 DEBUG [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 15:04:23 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:04:23 INFO  [Thread-11] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:04:23 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:04:23 INFO  [Thread-11] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:04:23 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:04:23 INFO  [Thread-11] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:04:23 INFO  [Thread-11] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:04:23 INFO  [Thread-11] c.z.h.HikariDataSource  -HikariPool-3 - Shutdown initiated...
+2025/09/30 15:04:23 INFO  [Thread-11] c.z.h.HikariDataSource  -HikariPool-3 - Shutdown completed.
+2025/09/30 15:04:23 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:04:23 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:04:23 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:04:23 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:04:23 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:04:23 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 156 ms
+2025/09/30 15:04:23 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:04:23 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:04:23 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-4 - Starting...
+2025/09/30 15:04:23 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@405dc966
+2025/09/30 15:04:23 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-4 - Start completed.
+2025/09/30 15:04:23 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-4)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:04:23 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:04:23 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:04:23 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:04:23 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:04:23 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 26 ms
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:04:23 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.512 seconds (process running for 370.813)
+2025/09/30 15:04:23 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:04:27 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 15:04:27 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 15:04:27 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Completed initialization in 1 ms
+2025/09/30 15:04:27 INFO  [http-nio-8080-exec-1] c.j.a.LoggingAspect  -Entering the method addEmployee
+2025/09/30 15:04:27 DEBUG [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 15:04:27 INFO  [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 15:04:31 DEBUG [http-nio-8080-exec-1] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 15:12:34 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:12:34 INFO  [Thread-15] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:12:34 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:12:34 INFO  [Thread-15] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:12:34 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:12:34 INFO  [Thread-15] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:12:34 INFO  [Thread-15] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:12:34 INFO  [Thread-15] c.z.h.HikariDataSource  -HikariPool-4 - Shutdown initiated...
+2025/09/30 15:12:34 INFO  [Thread-15] c.z.h.HikariDataSource  -HikariPool-4 - Shutdown completed.
+2025/09/30 15:12:34 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:12:34 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:12:34 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:12:34 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:12:34 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:12:34 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 152 ms
+2025/09/30 15:12:34 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:12:34 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:12:34 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-5 - Starting...
+2025/09/30 15:12:34 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2d20bb7e
+2025/09/30 15:12:34 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-5 - Start completed.
+2025/09/30 15:12:34 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-5)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:12:34 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:12:34 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:12:34 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:12:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:12:35 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:12:35 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:12:35 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:12:35 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 21 ms
+2025/09/30 15:12:35 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:12:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:12:35 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.513 seconds (process running for 861.91)
+2025/09/30 15:12:35 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:12:44 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 15:12:44 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 15:12:44 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Completed initialization in 1 ms
+2025/09/30 15:12:44 INFO  [http-nio-8080-exec-2] c.j.a.LoggingAspect  -Entering the method addEmployee
+2025/09/30 15:12:44 INFO  [http-nio-8080-exec-2] c.j.a.LoggingAspect  -Entering the method addEmployee
+2025/09/30 15:12:44 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -Entered into addEmployee method
+2025/09/30 15:12:44 INFO  [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -new Employee added
+2025/09/30 15:12:50 DEBUG [http-nio-8080-exec-2] c.j.s.i.EmployeeServiceImpl  -returning from addEmployee method
+2025/09/30 15:12:50 INFO  [http-nio-8080-exec-2] c.j.a.LoggingAspect  -Returning the method addEmployee
+2025/09/30 15:12:50 INFO  [http-nio-8080-exec-2] c.j.a.LoggingAspect  -Returning the method addEmployee
+2025/09/30 15:15:35 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:15:35 INFO  [Thread-19] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:15:35 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:15:35 INFO  [Thread-19] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:15:35 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:15:35 INFO  [Thread-19] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:15:35 INFO  [Thread-19] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:15:35 INFO  [Thread-19] c.z.h.HikariDataSource  -HikariPool-5 - Shutdown initiated...
+2025/09/30 15:15:35 INFO  [Thread-19] c.z.h.HikariDataSource  -HikariPool-5 - Shutdown completed.
+2025/09/30 15:15:35 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:15:35 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:15:35 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:15:35 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:15:35 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:15:35 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 137 ms
+2025/09/30 15:15:35 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:15:35 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:15:35 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-6 - Starting...
+2025/09/30 15:15:35 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3d79a2e7
+2025/09/30 15:15:35 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-6 - Start completed.
+2025/09/30 15:15:35 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-6)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:15:35 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:15:35 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:15:35 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:15:35 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:15:35 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 20 ms
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:15:35 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.468 seconds (process running for 1042.804)
+2025/09/30 15:15:35 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:19:53 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:19:53 INFO  [Thread-23] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:19:53 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:19:53 INFO  [Thread-23] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:19:53 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:19:53 INFO  [Thread-23] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:19:53 INFO  [Thread-23] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:19:53 INFO  [Thread-23] c.z.h.HikariDataSource  -HikariPool-6 - Shutdown initiated...
+2025/09/30 15:19:53 INFO  [Thread-23] c.z.h.HikariDataSource  -HikariPool-6 - Shutdown completed.
+2025/09/30 15:19:53 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:19:53 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:19:53 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:19:53 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:19:53 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:19:53 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 146 ms
+2025/09/30 15:19:53 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:19:53 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:19:53 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-7 - Starting...
+2025/09/30 15:19:53 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a202a10
+2025/09/30 15:19:53 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-7 - Start completed.
+2025/09/30 15:19:53 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-7)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:19:53 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:19:53 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:19:53 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:19:53 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:19:53 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 19 ms
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:19:53 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.47 seconds (process running for 1300.499)
+2025/09/30 15:19:53 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:20:11 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 15:20:11 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 15:20:11 INFO  [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet  -Completed initialization in 0 ms
+2025/09/30 15:20:11 WARN  [http-nio-8080-exec-1] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver  -Resolved [com.jfs.exceptions.EmployeeNotFoundException: Employee doesn't exist with the given email]
+2025/09/30 15:21:40 INFO  [File Watcher] o.s.b.d.a.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener  -Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025/09/30 15:21:40 INFO  [Thread-27] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:21:40 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:21:40 INFO  [Thread-27] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 15:21:40 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 15:21:40 INFO  [Thread-27] o.a.c.c.StandardService  -Stopping service [Tomcat]
+2025/09/30 15:21:40 INFO  [Thread-27] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:21:40 INFO  [Thread-27] c.z.h.HikariDataSource  -HikariPool-7 - Shutdown initiated...
+2025/09/30 15:21:40 INFO  [Thread-27] c.z.h.HikariDataSource  -HikariPool-7 - Shutdown completed.
+2025/09/30 15:21:40 INFO  [restartedMain] c.j.RevSpringBootApplication  -Starting RevSpringBootApplication using Java 24.0.1 with PID 5574 (/Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot/target/classes started by harshavardhanreddythotli in /Users/harshavardhanreddythotli/Carrier/STS-Workspace/RevSpringBoot)
+2025/09/30 15:21:40 DEBUG [restartedMain] c.j.RevSpringBootApplication  -Running with Spring Boot v3.5.6, Spring v6.2.11
+2025/09/30 15:21:40 INFO  [restartedMain] c.j.RevSpringBootApplication  -No active profile set, falling back to 1 default profile: "default"
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.d.r.c.RepositoryConfigurationDelegate  -Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 8080 (http)
+2025/09/30 15:21:40 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:21:40 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:21:40 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 133 ms
+2025/09/30 15:21:40 INFO  [restartedMain] o.h.j.i.u.LogHelper  -HHH000204: Processing PersistenceUnitInfo [name: default]
+2025/09/30 15:21:40 INFO  [restartedMain] o.h.c.i.RegionFactoryInitiator  -HHH000026: Second-level cache disabled
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo  -No LoadTimeWeaver setup: ignoring JPA class transformer
+2025/09/30 15:21:40 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-8 - Starting...
+2025/09/30 15:21:40 INFO  [restartedMain] c.z.h.p.HikariPool  -HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@25861617
+2025/09/30 15:21:40 INFO  [restartedMain] c.z.h.HikariDataSource  -HikariPool-8 - Start completed.
+2025/09/30 15:21:40 INFO  [restartedMain] o.h.o.c.pooling  -HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-8)']
+	Database driver: undefined/unknown
+	Database version: 8.4.5
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025/09/30 15:21:40 INFO  [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator  -HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 15:21:40 WARN  [restartedMain] o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration  -spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.d.a.OptionalLiveReloadServer  -LiveReload server is running on port 35729
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 8080 (http) with context path '/'
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat initialized with port 10000 (http)
+2025/09/30 15:21:40 INFO  [restartedMain] o.a.c.c.StandardService  -Starting service [Tomcat]
+2025/09/30 15:21:40 INFO  [restartedMain] o.a.c.c.StandardEngine  -Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025/09/30 15:21:40 INFO  [restartedMain] o.a.c.c.C.[.[.[/]  -Initializing Spring embedded WebApplicationContext
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.w.s.c.ServletWebServerApplicationContext  -Root WebApplicationContext: initialization completed in 19 ms
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.a.e.w.EndpointLinksResolver  -Exposing 14 endpoints beneath base path '/actuator'
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.w.e.t.TomcatWebServer  -Tomcat started on port 10000 (http) with context path '/'
+2025/09/30 15:21:40 INFO  [restartedMain] c.j.RevSpringBootApplication  -Started RevSpringBootApplication in 0.465 seconds (process running for 1407.532)
+2025/09/30 15:21:40 INFO  [restartedMain] o.s.b.d.a.ConditionEvaluationDeltaLoggingListener  -Condition evaluation unchanged
+2025/09/30 15:22:03 INFO  [http-nio-8080-exec-2] o.a.c.c.C.[.[.[/]  -Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025/09/30 15:22:03 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Initializing Servlet 'dispatcherServlet'
+2025/09/30 15:22:03 INFO  [http-nio-8080-exec-2] o.s.w.s.DispatcherServlet  -Completed initialization in 1 ms
+2025/09/30 15:22:03 INFO  [http-nio-8080-exec-2] c.j.a.LoggingAspect  -Error thrown from : findEmployeeByEmail
+2025/09/30 15:22:03 WARN  [http-nio-8080-exec-2] o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver  -Resolved [com.jfs.exceptions.EmployeeNotFoundException: Employee doesn't exist with the given email]
+2025/09/30 15:44:49 WARN  [HikariPool-8:housekeeper] c.z.h.p.HikariPool  -HikariPool-8 - Thread starvation or clock leap detected (housekeeper delta=1m9s21ms).
+2025/09/30 15:55:22 WARN  [HikariPool-8:housekeeper] c.z.h.p.HikariPool  -HikariPool-8 - Thread starvation or clock leap detected (housekeeper delta=7m2s932ms).
+2025/09/30 16:44:54 WARN  [HikariPool-8:housekeeper] c.z.h.p.HikariPool  -HikariPool-8 - Thread starvation or clock leap detected (housekeeper delta=15m31s597ms).
+2025/09/30 17:00:24 WARN  [HikariPool-8:housekeeper] c.z.h.p.HikariPool  -HikariPool-8 - Thread starvation or clock leap detected (housekeeper delta=15m30s529ms).
+2025/09/30 17:13:21 WARN  [HikariPool-8:housekeeper] c.z.h.p.HikariPool  -HikariPool-8 - Thread starvation or clock leap detected (housekeeper delta=12m56s699ms).
+2025/09/30 17:40:41 WARN  [HikariPool-8:housekeeper] c.z.h.p.HikariPool  -HikariPool-8 - Thread starvation or clock leap detected (housekeeper delta=1m49s969ms).
+2025/09/30 17:48:15 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 17:48:15 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 17:48:15 INFO  [SpringApplicationShutdownHook] o.s.b.w.e.t.GracefulShutdown  -Commencing graceful shutdown. Waiting for active requests to complete
+2025/09/30 17:48:15 INFO  [tomcat-shutdown] o.s.b.w.e.t.GracefulShutdown  -Graceful shutdown complete
+2025/09/30 17:48:15 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean  -Closing JPA EntityManagerFactory for persistence unit 'default'
+2025/09/30 17:48:15 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource  -HikariPool-8 - Shutdown initiated...
+2025/09/30 17:48:15 INFO  [SpringApplicationShutdownHook] c.z.h.HikariDataSource  -HikariPool-8 - Shutdown completed.

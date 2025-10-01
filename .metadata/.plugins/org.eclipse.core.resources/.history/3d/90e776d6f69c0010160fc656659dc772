@@ -1,0 +1,14 @@
+package com.jfs.service.impl;
+
+import com.jfs.model.Employee;
+import com.jfs.service.EmployeeService;
+
+public class EmployeeServiceImpl implements EmployeeService {
+
+	@Override
+	public Employee addEmployee(Employee employee) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

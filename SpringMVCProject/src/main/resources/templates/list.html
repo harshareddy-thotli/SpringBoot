@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+		<title>Home</title>
+	</head>
+	<body>
+		<table border="1">
+			<tr>
+				<th> S.No</th>
+				<th> Name</th>
+				<th> Password</th>
+			</tr>
+			<tbody>
+				<tr th:each="u, iter : ${user}">
+					<td th:text="${iter.index + 1}"></td>
+					<td th:text="${u.name}"></td>
+					<td th:text="${u.password}"></td>
+				</tr>
+			</tbody>
+		</table>
+		
+	</body>
+</html>
