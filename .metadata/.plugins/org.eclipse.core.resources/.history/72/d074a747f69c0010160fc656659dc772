@@ -1,8 +1,0 @@
-package com.jfs.dto;
-
-public class EmployeeRequestDto {
-	private String empName;
-	private String email;
-	private double salary;
-	private String dept;
-}

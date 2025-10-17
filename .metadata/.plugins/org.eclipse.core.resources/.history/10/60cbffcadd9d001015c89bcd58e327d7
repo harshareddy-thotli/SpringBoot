@@ -1,5 +1,0 @@
-package com.jfs.aspect;
-
-public class LoggingAspect {
-
-}

@@ -1,9 +1,0 @@
-package com.jfs.model;
-
-public class Employee {
-	private long empId;
-	private String empName;
-	private String email;
-	private double salary;
-	private String dept;
-}

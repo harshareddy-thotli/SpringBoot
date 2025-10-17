@@ -1,7 +1,0 @@
-package com.jfs.service;
-
-import com.jfs.model.Employee;
-
-public interface EmployeeService {
-	public Employee addEmployee(Employee employee);
-}
